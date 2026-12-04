@@ -1,0 +1,52 @@
+root {
+    --primary-color: #0284C7;
+    --bg-color: #F8FAFC;
+    --text-primary: #0F172A;
+    --surface-bg: #FFFFFF;
+    --border-color: #E2E8F0;
+}
+
+body.dark-mode {
+    --primary-color: #38BDF8;
+    --bg-color: #0B1120;
+    --text-primary: #F1F5F9;
+    --surface-bg: #1E293B;
+    --border-color: #334155;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: sans-serif;
+    padding: 16px;
+}
+
+#app {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#theme-toggle {
+    background: var(--surface-bg);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+#global-search {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    margin-bottom: 20px;
+}
+
+

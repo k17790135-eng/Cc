@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudios de Pediatría de César</title>
+    <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b5ed7">
+</head>
+<body>
+  if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  });
+}
+    <div id="app">
+        <header>
+            <h1>Estudios de Pediatría de César</h1>
+            <button id="theme-toggle">Modo Oscuro</button>
+        </header>
+
+        <section id="search-section">
+            <input type="text" id="global-search" placeholder="Buscar patologías o guías...">
+        </section>
+
+        <main id="modules-grid">
+            <!-- Módulo 1 -->
+            <a href="modulo1.html" style="text-decoration: none; color: inherit;">
+                <div class="module-card" data-id="1">
+                    <h3>Módulo 1</h3>
+                    <p>Introducción a la Especialidad y Control al Niño Sano</p>
+                    <div class="module-progress">
+                        <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+                    </div>
+                    <span class="status-badge completed">Completado</span>
+                </div>
+            </a>
+
+            <!-- Módulo 2 -->
+            <a href="modulo2.html" style="text-decoration: none; color: inherit;">
+                <div class="module-card" data-id="2">
+                    <h3>Módulo 2</h3>
+                    <p>Afecciones del Sistema Digestivo</p>
+                    <div class="module-progress">
+                        <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+                    </div>
+                    <span class="status-badge completed">Completado</span>
+                </div>
+            </a>
+
+            <!-- Módulo 3 -->
+            <a href="modulo3.html" style="text-decoration: none; color: inherit;">
+                <div class="module-card" data-id="3">
+                    <h3>Módulo 3</h3>
+                    <p>Afecciones del Sistema Respiratorio</p>
+                    <div class="module-progress">
+                        <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+                    </div>
+                    <span class="status-badge completed">Completado</span>
+                </div>
+            </a>
+
+            <!-- Módulo 4 -->
+            <a href="modulo4.html" style="text-decoration: none; color: inherit;">
+                <div class="module-card" data-id="4">
+                    <h3>Módulo 4</h3>
+                    <p>Afecciones del Sistema Renal</p>
+                    <div class="module-progress">
+                        <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+                    </div>
+                    <span class="status-badge completed">Completado</span>
+                </div>
+            </a>
+
+            <!-- Módulo 5 -->
+            <a href="modulo5.html" style="text-decoration: none; color: inherit;">
+                <div class="module-card" data-id="5">
+                    <h3>Módulo 5</h3>
+                    <p>Afecciones Quirúrgicas</p>
+                    <div class="module-progress">
+                        <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+                    </div>
+                    <span class="status-badge completed">Completado</span>
+                </div>
+            </a>
+
+            <!-- Módulo 6 -->
+            <a href="modulo6.html" style="text-decoration: none; color: inherit;">
+                <div class="module-card" data-id="6">
+                    <h3>Módulo 6</h3>
+                    <p>Afecciones del Sistema Nervioso</p>
+                    <div class="module-progress">
+                        <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+                    </div>
+                    <span class="status-badge completed">Completado</span>
+                </div>
+            </a>
+
+            <!-- Módulo 7 -->
+            <a href="modulo7.html" style="text-decoration: none; color: inherit;">
+                <div class="module-card" data-id="7">
+                    <h3>Módulo 7</h3>
+                    <p>Afecciones del Sistema Hemolinfopoyético</p>
+                    <div class="module-progress">
+                        <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+                    </div>
+                    <span class="status-badge completed">Completado</span>
+                </div>
+            </a>
+
+            <!-- Módulo 8 -->
+            <a href="modulo8.html" style="text-decoration: none; color: inherit;">
+                <div class="module-card" data-id="8">
+                    <h3>Módulo 8</h3>
+                    <p>Sistema Endocrino-Metabólico y Cardiovascular</p>
+                    <div class="module-progress">
+                        <div class="progress-bar"><div class="progress-fill" style="width: 100%;"></div></div>
+                    </div>
+                    <span class="status-badge completed">Completado</span>
+                </div>
+            </a>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
